@@ -1,0 +1,16 @@
+# Build directories
+[Bb]in/
+[Oo]bj/
+
+# IDE files
+.vs/
+.vscode/
+
+# Local dependencies and outputs
+dependency/
+output/
+*.asm
+*.exe
+*.pdb
+
+# Local test/verification artifacts (optional to keep or ignore; typical is to keep source code tests, but if they are compiled or temporary we can ignore them, let's keep them unless they are large)
