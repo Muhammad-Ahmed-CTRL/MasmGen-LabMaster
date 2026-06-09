@@ -1,16 +1,21 @@
-# Build directories
-[Bb]in/
-[Oo]bj/
-
-# IDE files
+bin/
+obj/
 .vs/
-.vscode/
 
-# Local dependencies and outputs
-dependency/
 output/
-*.asm
-*.exe
-*.pdb
+verify32/
+verify64/
+focused_output/
+lab_master_output/
+examples/
 
-# Local test/verification artifacts (optional to keep or ignore; typical is to keep source code tests, but if they are compiled or temporary we can ignore them, let's keep them unless they are large)
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.lst
+*.map
+*.log
+
+# Keep dependency local; do not publish Irvine files unless intentionally allowed
+dependency/
