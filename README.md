@@ -23,7 +23,7 @@ It is designed for Computer Organization and Assembly Language labs where studen
   * Character logic
   * Bit manipulation
   * Arithmetic instruction demos
-  * 8-bit, 16-bit, 32-bit, and 64-bit register usage
+  * 8-bit, 16-bit, 32bit, and 64-bit register usage
 
 ## Example Commands
 
